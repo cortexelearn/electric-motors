@@ -5810,7 +5810,7 @@ const MOTOR_LESSONS = [
   phase: "Phase 2", phaseColor: "#1c4a7a",
   title: "Brushed DC Motors",
   subtitle: "Construction, commutator/brush physics, where they win — and where they lose.",
-  time: "35 min", type: "Motor Type",
+  time: "25 min", type: "Motor Type",
   video: { id: "GQatiB-JHdI", title: "How does an Electric Motor work? DC Motor explained — The Engineering Mindset" },
   content: [
     { type: "p", text: "The brushed DC motor is the simplest practical electric motor to drive. It's been around since the 1830s and it's still everywhere — cordless power tools, automotive accessories, toys, and simple servos (while corded AC tools often use series-wound 'universal' brushed motors that run on AC or DC). Despite predictions of obsolescence, it persists because for many applications it's the right answer at the right price." },
@@ -5872,7 +5872,7 @@ const MOTOR_LESSONS = [
         "ITAR-restricted applications where brushless control electronics aren't approved for use in the operating environment"
       ],
       correct: 0,
-      explanation: "Brushed DC still wins in cost-sensitive, simple-control, low-duty-cycle applications. Wiper motors, basic gear motors, toys, automotive seat/window actuators. Where total cost of ownership matters and the lifecycle is short, brushed DC's simplicity (just apply voltage, vary speed) beats brushless complexity. For high-performance or long-life applications, brushless wins." },
+      explanation: "Brushed DC still wins in cost-sensitive, simple-control, low-duty-cycle applications. Wiper motors, basic gear motors, toys, automotive seat/window actuators. Where upfront cost (motor plus drive) matters most and the lifecycle is short, brushed DC's simplicity (just apply voltage, vary speed) beats brushless complexity. For high-performance or long-life applications, brushless wins." },
     { question: "Why do low-cost iron-core brushed DC motors typically have more cogging than servo-grade brushless designs?",
       options: [
         "Brushed DC motors are mechanically less precise — the cogging comes from machined parts rather than the magnetic design",
@@ -5881,7 +5881,7 @@ const MOTOR_LESSONS = [
         "Brushed DC motors have no cogging at all, because the commutator switches current before any detent position can form"
       ],
       correct: 1,
-      explanation: "Cogging torque comes from rotor magnets attracting to stator iron tooth alignments. Designs that minimize cogging use skewed slots, fractional slot/pole counts, and specialized magnet geometries — generally driving up cost. Brushed DC motors are usually built for cost, not low cogging. Brushless motors aimed at servo applications use cogging-minimizing techniques. Coreless (ironless) brushed motors are the exception to the brushed pattern: with no slotted rotor iron they have almost no cogging. And the commutator has nothing to do with cogging, because cogging exists even with zero current." }
+      explanation: "Cogging torque comes from attraction between permanent magnets and slotted iron teeth (in brushed DC, stator magnets pulling on slotted rotor iron; in brushless motors, rotor magnets pulling on stator teeth). Designs that minimize cogging use skewed slots, fractional slot/pole counts, and specialized magnet geometries — generally driving up cost. Brushed DC motors are usually built for cost, not low cogging. Brushless motors aimed at servo applications use cogging-minimizing techniques. Coreless (ironless) brushed motors are the exception to the brushed pattern: with no slotted rotor iron they have almost no cogging. And the commutator has nothing to do with cogging, because cogging exists even with zero current." }
   ]
 },
 
