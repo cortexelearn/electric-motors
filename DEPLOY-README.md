@@ -4,7 +4,7 @@ Deploy to: https://cortexelearn.github.io/electric-motors/  (repo name: electric
 
 This version adds an "All Courses" back link in the sidebar (href="../") so the
 PWA can return to the landing page — fixes the standalone dead-end.
-Includes the exam phase-normalization fix. Cache: cortexedge-electric-motors-v3.
+Includes the exam phase-normalization fix. Cache: cortexedge-electric-motors-v13.
 
 ## Deploy / redeploy
 1. Repo named exactly: electric-motors
